@@ -84,6 +84,9 @@ daily-learning-records/
 | Java | 网络编程 | [网络编程.md](Java/网络编程/网络编程.md) | [网络编程总结.java](Java/网络编程/网络编程总结.java) |
 | Java | Lambda表达式 | [Lambda表达式.md](Java/Lambda表达式/Lambda表达式.md) | [Lambda表达式总结.java](Java/Lambda表达式/Lambda表达式总结.java) |
 | Java | Stream流 | [Stream流.md](Java/Stream流/Stream流.md) | [Stream流总结.java](Java/Stream流/Stream流总结.java) |
+| Java | HashMap源码 | [HashMap源码.md](Java/HashMap源码/HashMap源码.md) | [HashMap源码总结.java](Java/HashMap源码/HashMap源码总结.java) |
+| Java | Optional类 | [Optional类.md](Java/Optional类/Optional类.md) | [Optional类总结.java](Java/Optional类/Optional类总结.java) |
+| Java | 线程池 | [线程池.md](Java/线程池/线程池.md) | [线程池总结.java](Java/线程池/线程池总结.java) |
 | MySQL | 约束 | [约束.md](MySQL/约束/约束.md) | [约束练习.sql](MySQL/约束/约束练习.sql) |
 | MySQL | 视图 | [视图.md](MySQL/视图/视图.md) | [视图练习.sql](MySQL/视图/视图练习.sql) |
 | MySQL | 变量 | [变量.md](MySQL/变量/变量.md) | [变量练习.sql](MySQL/变量/变量练习.sql) |
@@ -102,6 +105,9 @@ daily-learning-records/
 | MySQL | MVCC | [MVCC.md](MySQL/MVCC/MVCC.md) | [MVCC练习.sql](MySQL/MVCC/MVCC练习.sql) |
 | MySQL | 日志体系 | [日志体系.md](MySQL/日志体系/日志体系.md) | [日志体系练习.sql](MySQL/日志体系/日志体系练习.sql) |
 | MySQL | 主从复制 | [主从复制.md](MySQL/主从复制/主从复制.md) | [主从复制练习.sql](MySQL/主从复制/主从复制练习.sql) |
+| MySQL | 存储引擎 | [存储引擎.md](MySQL/存储引擎/存储引擎.md) | [存储引擎练习.sql](MySQL/存储引擎/存储引擎练习.sql) |
+| MySQL | 慢查询日志 | [慢查询日志.md](MySQL/慢查询日志/慢查询日志.md) | [慢查询日志练习.sql](MySQL/慢查询日志/慢查询日志练习.sql) |
+| MySQL | 权限管理 | [权限管理.md](MySQL/权限管理/权限管理.md) | [权限管理练习.sql](MySQL/权限管理/权限管理练习.sql) |
 
 ---
 
