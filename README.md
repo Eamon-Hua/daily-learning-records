@@ -37,7 +37,16 @@ daily-learning-records/
 │   ├── 线程安全/
 │   ├── 网络编程/
 │   ├── Lambda表达式/
-│   └── Stream流/
+│   ├── Stream流/
+│   ├── HashMap源码/
+│   ├── Optional类/
+│   ├── 线程池/
+│   ├── JVM内存区域/
+│   ├── 垃圾回收/
+│   ├── 类加载机制/
+│   ├── CAS与原子类/
+│   ├── ThreadLocal/
+│   └── AQS概述/
 └── MySQL/
     ├── 约束/
     ├── 视图/
@@ -56,7 +65,16 @@ daily-learning-records/
     ├── 锁机制/
     ├── MVCC/
     ├── 日志体系/
-    └── 主从复制/
+    ├── 主从复制/
+    ├── 存储引擎/
+    ├── 慢查询日志/
+    ├── 权限管理/
+    ├── 间隙锁与临键锁/
+    ├── 递归CTE/
+    ├── JSON类型/
+    ├── EXPLAIN进阶/
+    ├── 覆盖索引与回表/
+    └── 分库分表概念/
 ```
 
 ---
@@ -87,6 +105,12 @@ daily-learning-records/
 | Java | HashMap源码 | [HashMap源码.md](Java/HashMap源码/HashMap源码.md) | [HashMap源码总结.java](Java/HashMap源码/HashMap源码总结.java) |
 | Java | Optional类 | [Optional类.md](Java/Optional类/Optional类.md) | [Optional类总结.java](Java/Optional类/Optional类总结.java) |
 | Java | 线程池 | [线程池.md](Java/线程池/线程池.md) | [线程池总结.java](Java/线程池/线程池总结.java) |
+| Java | JVM内存区域 | [JVM内存区域.md](Java/JVM内存区域/JVM内存区域.md) | [JVM内存区域总结.java](Java/JVM内存区域/JVM内存区域总结.java) |
+| Java | 垃圾回收 | [垃圾回收.md](Java/垃圾回收/垃圾回收.md) | [垃圾回收总结.java](Java/垃圾回收/垃圾回收总结.java) |
+| Java | 类加载机制 | [类加载机制.md](Java/类加载机制/类加载机制.md) | [类加载机制总结.java](Java/类加载机制/类加载机制总结.java) |
+| Java | CAS与原子类 | [CAS与原子类.md](Java/CAS与原子类/CAS与原子类.md) | [CAS与原子类总结.java](Java/CAS与原子类/CAS与原子类总结.java) |
+| Java | ThreadLocal | [ThreadLocal.md](Java/ThreadLocal/ThreadLocal.md) | [ThreadLocal总结.java](Java/ThreadLocal/ThreadLocal总结.java) |
+| Java | AQS概述 | [AQS概述.md](Java/AQS概述/AQS概述.md) | [AQS概述总结.java](Java/AQS概述/AQS概述总结.java) |
 | MySQL | 约束 | [约束.md](MySQL/约束/约束.md) | [约束练习.sql](MySQL/约束/约束练习.sql) |
 | MySQL | 视图 | [视图.md](MySQL/视图/视图.md) | [视图练习.sql](MySQL/视图/视图练习.sql) |
 | MySQL | 变量 | [变量.md](MySQL/变量/变量.md) | [变量练习.sql](MySQL/变量/变量练习.sql) |
@@ -108,6 +132,12 @@ daily-learning-records/
 | MySQL | 存储引擎 | [存储引擎.md](MySQL/存储引擎/存储引擎.md) | [存储引擎练习.sql](MySQL/存储引擎/存储引擎练习.sql) |
 | MySQL | 慢查询日志 | [慢查询日志.md](MySQL/慢查询日志/慢查询日志.md) | [慢查询日志练习.sql](MySQL/慢查询日志/慢查询日志练习.sql) |
 | MySQL | 权限管理 | [权限管理.md](MySQL/权限管理/权限管理.md) | [权限管理练习.sql](MySQL/权限管理/权限管理练习.sql) |
+| MySQL | 间隙锁与临键锁 | [间隙锁与临键锁.md](MySQL/间隙锁与临键锁/间隙锁与临键锁.md) | [间隙锁与临键锁练习.sql](MySQL/间隙锁与临键锁/间隙锁与临键锁练习.sql) |
+| MySQL | 递归CTE | [递归CTE.md](MySQL/递归CTE/递归CTE.md) | [递归CTE练习.sql](MySQL/递归CTE/递归CTE练习.sql) |
+| MySQL | JSON类型 | [JSON类型.md](MySQL/JSON类型/JSON类型.md) | [JSON类型练习.sql](MySQL/JSON类型/JSON类型练习.sql) |
+| MySQL | EXPLAIN进阶 | [EXPLAIN进阶.md](MySQL/EXPLAIN进阶/EXPLAIN进阶.md) | [EXPLAIN进阶练习.sql](MySQL/EXPLAIN进阶/EXPLAIN进阶练习.sql) |
+| MySQL | 覆盖索引与回表 | [覆盖索引与回表.md](MySQL/覆盖索引与回表/覆盖索引与回表.md) | [覆盖索引与回表练习.sql](MySQL/覆盖索引与回表/覆盖索引与回表练习.sql) |
+| MySQL | 分库分表概念 | [分库分表概念.md](MySQL/分库分表概念/分库分表概念.md) | [分库分表概念练习.sql](MySQL/分库分表概念/分库分表概念练习.sql) |
 
 ---
 
