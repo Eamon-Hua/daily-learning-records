@@ -46,7 +46,10 @@ daily-learning-records/
 │   ├── 类加载机制/
 │   ├── CAS与原子类/
 │   ├── ThreadLocal/
-│   └── AQS概述/
+│   ├── AQS概述/
+│   ├── 单例模式/
+│   ├── 工厂方法与代理模式/
+│   └── JUnit单元测试/
 └── MySQL/
     ├── 约束/
     ├── 视图/
@@ -74,7 +77,10 @@ daily-learning-records/
     ├── JSON类型/
     ├── EXPLAIN进阶/
     ├── 覆盖索引与回表/
-    └── 分库分表概念/
+    ├── 分库分表概念/
+    ├── 事件调度器/
+    ├── 临时表/
+    └── 数据导入导出/
 ```
 
 ---
@@ -111,6 +117,9 @@ daily-learning-records/
 | Java | CAS与原子类 | [CAS与原子类.md](Java/CAS与原子类/CAS与原子类.md) | [CAS与原子类总结.java](Java/CAS与原子类/CAS与原子类总结.java) |
 | Java | ThreadLocal | [ThreadLocal.md](Java/ThreadLocal/ThreadLocal.md) | [ThreadLocal总结.java](Java/ThreadLocal/ThreadLocal总结.java) |
 | Java | AQS概述 | [AQS概述.md](Java/AQS概述/AQS概述.md) | [AQS概述总结.java](Java/AQS概述/AQS概述总结.java) |
+| Java | 单例模式 | [单例模式.md](Java/单例模式/单例模式.md) | [单例模式总结.java](Java/单例模式/单例模式总结.java) |
+| Java | 工厂方法与代理模式 | [工厂方法与代理模式.md](Java/工厂方法与代理模式/工厂方法与代理模式.md) | [工厂方法与代理模式总结.java](Java/工厂方法与代理模式/工厂方法与代理模式总结.java) |
+| Java | JUnit单元测试 | [JUnit单元测试.md](Java/JUnit单元测试/JUnit单元测试.md) | [JUnit单元测试总结.java](Java/JUnit单元测试/JUnit单元测试总结.java) |
 | MySQL | 约束 | [约束.md](MySQL/约束/约束.md) | [约束练习.sql](MySQL/约束/约束练习.sql) |
 | MySQL | 视图 | [视图.md](MySQL/视图/视图.md) | [视图练习.sql](MySQL/视图/视图练习.sql) |
 | MySQL | 变量 | [变量.md](MySQL/变量/变量.md) | [变量练习.sql](MySQL/变量/变量练习.sql) |
@@ -138,6 +147,9 @@ daily-learning-records/
 | MySQL | EXPLAIN进阶 | [EXPLAIN进阶.md](MySQL/EXPLAIN进阶/EXPLAIN进阶.md) | [EXPLAIN进阶练习.sql](MySQL/EXPLAIN进阶/EXPLAIN进阶练习.sql) |
 | MySQL | 覆盖索引与回表 | [覆盖索引与回表.md](MySQL/覆盖索引与回表/覆盖索引与回表.md) | [覆盖索引与回表练习.sql](MySQL/覆盖索引与回表/覆盖索引与回表练习.sql) |
 | MySQL | 分库分表概念 | [分库分表概念.md](MySQL/分库分表概念/分库分表概念.md) | [分库分表概念练习.sql](MySQL/分库分表概念/分库分表概念练习.sql) |
+| MySQL | 事件调度器 | [事件调度器.md](MySQL/事件调度器/事件调度器.md) | [事件调度器练习.sql](MySQL/事件调度器/事件调度器练习.sql) |
+| MySQL | 临时表 | [临时表.md](MySQL/临时表/临时表.md) | [临时表练习.sql](MySQL/临时表/临时表练习.sql) |
+| MySQL | 数据导入导出 | [数据导入导出.md](MySQL/数据导入导出/数据导入导出.md) | [数据导入导出练习.sql](MySQL/数据导入导出/数据导入导出练习.sql) |
 
 ---
 
